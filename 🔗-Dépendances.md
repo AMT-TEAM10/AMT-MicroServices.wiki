@@ -10,3 +10,5 @@ Le projet repose sur les dépendances suivantes:
 * [Jackson](https://github.com/FasterXML/jackson)
    > Jackson est une librairie permettant la sérialisation de données dans différents format en Java. Cette libraire est très populaire dans le monde Java.
 
+* [Java Spring Boot](https://spring.io/projects/spring-boot)
+
