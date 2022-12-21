@@ -11,5 +11,5 @@ Le projet repose sur les dépendances suivantes:
    > Jackson est une librairie permettant la sérialisation de données dans différents format en Java. Cette libraire est très populaire dans le monde Java.
 
 * [Java Spring Boot](https://spring.io/projects/spring-boot)
- > Java Spring Boot est le framework que nous avons utilisé pour créer les APIs de nos microservices
+   > Java Spring Boot est le framework que nous avons utilisé pour créer les APIs de nos microservices
 
