@@ -23,3 +23,7 @@ Ressources utiles et aides à la conception / compréhension de l'application:
 * [Correction de problème d'accès docker compose](https://phoenixnap.com/kb/docker-permission-denied)
 
 * [Image docker utilisée - Amazoncorretto](https://hub.docker.com/_/amazoncorretto)
+
+## REST
+
+* [Convention de nommage REST](https://restfulapi.net/resource-naming/)
